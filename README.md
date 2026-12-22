@@ -17,6 +17,7 @@ My public repositories are learning projects. I build them to understand each la
 | Languages | Python, TypeScript, Java, SQL |
 | Backend & data | FastAPI, Pydantic, REST APIs, PostgreSQL, MySQL, FAISS, sentence-transformers |
 | Frontend | React, Vite, HTML/CSS, Web Workers |
+| Desktop | Python, Tkinter |
 | Practice | Git, GitHub, pytest, Vitest, data structures & algorithms, OOP |
 
 ## Featured projects
@@ -28,6 +29,7 @@ My public repositories are learning projects. I build them to understand each la
 | **PC Builder** | PC-part compatibility checker with 13 explainable rules across socket, memory, clearance, cooling and PSU. 21 tests. | TypeScript, React, Vite | [Repo](https://github.com/adarsh014-dot/pc-builder) · [Live demo](https://adarsh014-dot.github.io/pc-builder/) |
 | **MergeScope** | Instrumented merge sort workbench with recursion-tree replay, CSV import and Web Worker sorting. 49 Vitest tests. | TypeScript, React, Web Workers | [Repo](https://github.com/adarsh014-dot/mergescope) · [Live demo](https://adarsh014-dot.github.io/mergescope/) |
 | **CarbonLedger** | Carbon-credit tracking, trading and retirement DApp deployed to the Sepolia testnet. | Solidity, ERC-1155, React, Hardhat | [Repo](https://github.com/adarsh014-dot/carbonledger) |
+| **Chat Translator** | Two-way desktop translator for chats with language swap, copy/clear buttons, history and 37 languages. 8 unit tests. | Python, Tkinter | [Repo](https://github.com/adarsh014-dot/chat-translator) |
 
 ## Find me
 
